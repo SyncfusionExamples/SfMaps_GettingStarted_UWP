@@ -8,7 +8,7 @@
 
   <Identity
     Name="6bb86df7-9c23-4a0d-a0c4-dc9eee0211bd"
-    Publisher="CN=RamyaSoundarRajan"
+    Publisher="CN=Syncfusion"
     Version="1.0.0.0" />
 
   <mp:PhoneIdentity PhoneProductId="6bb86df7-9c23-4a0d-a0c4-dc9eee0211bd" PhonePublisherId="00000000-0000-0000-0000-000000000000"/>
